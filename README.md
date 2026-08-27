@@ -239,7 +239,7 @@ Traditional sign language communication can become difficult when the people inv
 
 **Sandhiya S S**
 
-🎓 B.Tech — Artificial Intelligence & Data Science
+🎓 B.Tech — Artificial Intelligence & Machine Learning
 💡 Interested in **AI, Machine Learning, Computer Vision & Generative AI**
 
 ---
