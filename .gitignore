@@ -29,3 +29,4 @@ sign-language-resources
 assets/
 *[_-]urls.json
 *checksum.json
+venv/
